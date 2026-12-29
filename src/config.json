@@ -1,0 +1,12 @@
+{
+  "appVersion": "1.8.0",
+  "port": 19222,
+  "bindAddress": "127.0.0.1",
+  "windowsExecutableName": "github.exe",
+  "windowsInstallHints": [
+    "D:\\18036\\github\\GitHub Copilot\\github.exe",
+    "%LOCALAPPDATA%\\Programs\\GitHub Copilot\\github.exe",
+    "%LOCALAPPDATA%\\GitHub Copilot\\github.exe",
+    "%ProgramFiles%\\GitHub Copilot\\github.exe"
+  ]
+}

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+PREFIX="$HOME/Library/Application Support/GitHubCopilotZhHans"
+pkill -f "$PREFIX/inject.mjs" 2>/dev/null || true
+rm -rf "$PREFIX"
+echo "已卸载汉化插件。官方 GitHub Copilot 未被修改。"

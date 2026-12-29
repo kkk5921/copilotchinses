@@ -17,7 +17,9 @@
 
 - 不读取、不修改登录凭据、token、聊天记录或会话数据库。
 - 不绕过身份验证、许可或代码签名。
-- 调试端口只绑定 `127.0.0.1:19222`，并且只在用本插件启动器打开应用时存在。
+- 调试端口只绑定 `127.0.0.1`，启动时自动选择空闲端口，并且只在用本插件启动器打开应用时存在。
+- 注入前会确认该端口属于 GitHub Copilot 的 WebView，不会连接到 Cursor 或其他应用的检查器。
+- 如果汉化没有生效，启动器会弹出错误，而不会假装成功。
 - 用官方原来的 “GitHub Copilot” 图标启动，界面仍是英文。
 - 卸载后只删除本插件文件和“GitHub Copilot 中文”快捷方式。
 
@@ -53,7 +55,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 2. 双击 **GitHub Copilot 中文**。
 3. 登录页、侧边栏、设置等主界面应显示简体中文。
 
-Windows 启动器使用系统自带的 PowerShell 注入，不需要 Node.js。
+Windows 启动器使用系统自带的 PowerShell 注入，不需要 Node.js。若 19222 等端口已被 Cursor 占用，启动器会改用其他空闲端口，不会关闭 Cursor。若之前已经安装过本插件，请重新运行 `install.ps1`，再用“GitHub Copilot 中文”启动。
 
 ### 卸载
 
@@ -125,4 +127,5 @@ bash "$HOME/Library/Application Support/GitHubCopilotZhHans/uninstall-macos.sh"
 
 ```bash
 node tests/test-dictionary.mjs
+node tests/test-endpoint.mjs
 ```

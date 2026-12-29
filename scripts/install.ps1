@@ -20,6 +20,7 @@ New-Item -ItemType Directory -Force -Path $installDir | Out-Null
 Copy-Item -Recurse -Force (Join-Path $repoRoot 'src\*') $installDir
 Copy-Item -Force (Join-Path $PSScriptRoot 'launch.ps1') (Join-Path $installDir 'launch.ps1')
 Copy-Item -Force (Join-Path $PSScriptRoot 'Find-Copilot.ps1') (Join-Path $installDir 'Find-Copilot.ps1')
+Copy-Item -Force (Join-Path $PSScriptRoot 'Debug-Endpoint.ps1') (Join-Path $installDir 'Debug-Endpoint.ps1')
 Copy-Item -Force (Join-Path $PSScriptRoot 'uninstall.ps1') (Join-Path $installDir 'uninstall.ps1')
 Copy-Item -Force (Join-Path $repoRoot 'src\inject.ps1') (Join-Path $installDir 'inject.ps1')
 

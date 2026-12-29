@@ -1,6 +1,6 @@
 {
   "appVersion": "1.8.0",
-  "port": 19222,
+  "port": 0,
   "bindAddress": "127.0.0.1",
   "windowsExecutableName": "github.exe",
   "windowsInstallHints": [
